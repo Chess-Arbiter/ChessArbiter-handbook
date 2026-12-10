@@ -2,7 +2,7 @@ import { siteTitle } from "../../../../constants/titles";
 
 export const metadata = {
   title: `Chess Square Color Privacy Policy | ${siteTitle}`,
-  description: "Privacy Policy for the Chess Square Color app and web game",
+  description: "Privacy Policy for the Chess Square Color Android app",
 };
 
 export default function SquareColorPrivacyPage() {
@@ -12,19 +12,17 @@ export default function SquareColorPrivacyPage() {
       <p>Last updated: November 25, 2026</p>
       <p>
         This policy describes how <strong>Chess Square Color</strong>, the
-        chess training game for Android and the web, handles your information.
-        The short version: the game does not collect, upload or share any
-        personal data.
+        chess training app for Android, handles your information. The short
+        version: the app does not collect, upload or share any personal data.
       </p>
       <h2>Information We Collect</h2>
       <p>
         We do not collect any personal information. There are no accounts,
-        sign-ups, analytics, advertising or tracking of any kind, and the game
-        does not use cookies.
+        sign-ups, analytics, advertising or tracking of any kind.
       </p>
       <h2>Information Stored on Your Device</h2>
       <p>
-        The game saves the following on your device, so it is ready the next
+        The app saves the following on your device, so it is ready the next
         time you play:
       </p>
       <ul>
@@ -33,28 +31,19 @@ export default function SquareColorPrivacyPage() {
         <li>the board mode and game time you last selected.</li>
       </ul>
       <p>
-        This information is stored only in the app&apos;s storage or, on the
-        web, in your browser&apos;s local storage. It is never sent to us or
-        anyone else. You can delete it at any time by clearing the app&apos;s
-        storage, uninstalling the app or clearing the site data in your
-        browser.
+        This information is stored only on your device. It is never sent to
+        us or anyone else. You can delete it at any time by clearing the
+        app&apos;s storage or uninstalling the app.
       </p>
       <p>
         The state of a timed game in progress is kept only in memory and is
-        lost when you close the game.
+        lost when you close the app.
       </p>
       <h2>Internet and Offline Use</h2>
       <p>
-        The Android app works fully offline. It does not send any data over
+        The app works fully offline. It does not send any data over
         the internet and does not contact any server. The only exception is
         the &quot;Privacy&quot; link, which opens this page in your browser.
-      </p>
-      <p>
-        The web version is hosted on{" "}
-        <a href="https://vercel.com/legal/privacy-policy">Vercel</a>. Like any
-        web host, Vercel may automatically process technical information such
-        as your IP address and browser type to deliver the page and protect
-        against abuse. We do not access or use this information.
       </p>
       <h2>App Permissions</h2>
       <p>
