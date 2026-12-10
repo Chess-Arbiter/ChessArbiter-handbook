@@ -2,6 +2,8 @@
 
 **11.1** The players shall take no action that will bring the game of chess into disrepute.
 
+**11.2** Playing venue and playing area:
+
 **11.2.1** The ‘playing venue’ is defined as the ‘playing area’, rest rooms, toilets, refreshment area, area set aside for smoking and other places as designated by the arbiter.
 
 **11.2.2** The playing area is defined as the place where the games of a competition are played.
@@ -14,15 +16,19 @@
 
 **11.2.3.3** a person who is neither a player nor arbiter be allowed access to the playing area.
 
-**11.2.4** The regulations of an event may specify that the opponent of the player having a move must report to the arbiter when he wishes to leave the playing area.
+**11.2.4** The regulations of an event may specify that the opponent of the player having a move must report to the arbiter when he/she wishes to leave the playing area.
+
+**11.3** Notes and electronic devices:
 
 **11.3.1** During play the players are forbidden to use any notes, sources of information or advice, or analyse any game on another chessboard.
 
-**11.3.2.1** During a game, a player is forbidden to have any electronic device not specifically approved by the arbiter in the playing venue. However, the regulations of an event may allow such devices to be stored in a player’s bag, provided the device is completely switched off. This bag must be placed as agreed with the arbiter. Both players are forbidden to use this bag without permission of the arbiter.
+**11.3.2** During a game, a player is forbidden to have any electronic device not specifically approved by the arbiter in the playing venue.
+
+**11.3.2.1** However, the regulations of an event may allow such devices to be stored in a player’s bag, provided the device is completely switched off. This bag must be placed as agreed with the arbiter. Both players are forbidden to use this bag without permission of the arbiter.
 
 **11.3.2.2** If it is evident that a player has such a device on their person in the playing venue, the player shall lose the game. The opponent shall win. The regulations of an event may specify a different, less severe, penalty.
 
-**11.3.3** The arbiter may require the player to allow his clothes, bags, other items or body to be inspected, in private. The arbiter or person authorised by the arbiter shall inspect the player, and shall be of the same gender as the player. If a player refuses to cooperate with these obligations, the arbiter shall take measures in accordance with [Article 12.9.](./article12)
+**11.3.3** The arbiter may require the player to allow his/her clothes, bags, other items or body to be inspected, in private. The arbiter or person authorised by the arbiter shall inspect the player, and shall be of the same gender as the player. If a player refuses to cooperate with these obligations, the arbiter shall take measures in accordance with [Article 12.9.](./article12)
 
 **11.3.4** Smoking, including e-cigarettes, is permitted only in the section of the venue designated by the arbiter.
 
@@ -42,4 +48,4 @@
 
 **11.11** Both players must assist the arbiter in any situation requiring reconstruction of the game, including draw claims.
 
-**11.12** Checking three times occurrence of the position or 50 moves claim is a duty of a the players, under supervision of the arbiter.
+**11.12** Checking a ‘three times occurrence of the position’ or a ’50 moves’ claim is a duty of the players, under supervision of the arbiter.

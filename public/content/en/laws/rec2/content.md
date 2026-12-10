@@ -2,7 +2,7 @@
 
 **II.1** Before a Chess960 game a starting position is randomly set up, subject to certain rules. After this, the game is played in the same way as regular chess. In particular, pieces and pawns have their normal moves, and each player's objective is to checkmate the opponent's king.
 
-## II.2 Starting-position requirements
+## II.2 Starting position requirements
 
 The starting position for Chess960 must meet certain rules. White pawns are placed on the second rank as in regular chess. All remaining white pieces are placed randomly on the first rank, but with the following restrictions:
 
@@ -26,13 +26,13 @@ The starting position for Chess960 must meet certain rules. White pawns are plac
 
 **II.3.2.3** king-move-only castling: by making only a move with the king, or
 
-**II.3.2.4** rook-move-only castling: by making only a move with the rook..
+**II.3.2.4** rook-move-only castling: by making only a move with the rook.
 
 **II.3.2.5** Recommendations:
 
-**II.3.2.5.1** When castling on a physical board with a human player, it is recommended that the king be moved outside the playing surface next to his final position, the rook then be moved from its starting position to its final position, and then the king be placed on his final square.
+When castling on a physical board with a human player, it is recommended that the king be moved outside the playing surface next to his/her final position, the rook then be moved from its starting position to its final position, and then the king be placed on his final square.
 
-**II.3.2.5.2** After castling, the rook and king's final positions should be exactly the same positions as they would be in regular chess.
+After castling, the rook and king's final positions should be exactly the same positions as they would be in regular chess.
 
 **II.3.2.6** Clarification:
 
@@ -40,12 +40,12 @@ Thus, after c-side castling (notated as 0-0-0 and known as queen-side castling i
 
 **II.3.2.7** Notes
 
-**II.3.2.7.1** To avoid any misunderstanding, it may be useful to state "I am about to castle" before castling.
+To avoid any misunderstanding, it may be useful to state "I am about to castle" before castling.
 
-**II.3.2.7.2** In some starting positions, the king or rook (but not both) does not move during castling.
+In some starting positions, the king or rook (but not both) does not move during castling.
 
-**II.3.2.7.3** In some starting positions, castling can take place as early as the first move.
+In some starting positions, castling can take place as early as the first move.
 
-**II.3.2.7.4** All the squares between the king's initial and final squares (including the final square) and all the squares between the rook's initial and final squares (including the final square) must be vacant except for the king and castling rook.
+All the squares between the king's initial and final squares (including the final square) and all the squares between the rook's initial and final squares (including the final square) must be vacant except for the king and castling rook.
 
-**II.3.2.7.5** In some starting positions, some squares can stay filled during castling that would have to be vacant in regular chess. For example, after c-side castling 0-0-0, it is possible to have a, b, and/or e still filled, and after g-side castling (0-0), it is possible to have e and/or h filled.
+In some starting positions, some squares can stay filled during castling that would have to be vacant in regular chess. For example, after c-side castling 0-0-0, it is possible to have a, b, and/or e still filled, and after g-side castling (0-0), it is possible to have e and/or h filled.

@@ -16,13 +16,13 @@
 
 **D.2** The following regulations shall govern play:
 
-**D.2.1** The moves shall be announced clearly, repeated by the opponent and executed on his chessboard. When promoting a pawn, the player must announce which piece is chosen. To make the announcement as clear as possible, the use of the following names is suggested instead of the corresponding letters:
+**D.2.1** The moves shall be announced clearly, repeated by the opponent and executed on his/her chessboard. When promoting a pawn, the player must announce which piece is chosen. To make the announcement as clear as possible, the use of the following names is suggested instead of the corresponding letters:
 
-**A** - AnnaB - BellaC - CesarD - DavidE - EvaF - FelixG - GustavH - Hector
+A - Anna, B - Bella, C - Cesar, D - David, E - Eva, F - Felix, G - Gustav, H - Hector
 
 **Unless** the arbiter decides otherwise, ranks from White to Black shall be given the German numbers
 
-**1** - eins2 - zwei3 - drei4 - vier5 - fuenf6 - sechs7 - sieben8 - acht
+1 - eins, 2 - zwei, 3 - drei, 4 - vier, 5 - fuenf, 6 - sechs, 7 - sieben, 8 - acht
 
 **Castling** is announced “Lange Rochade” (German for long castling) and “Kurze Rochade” (German for short castling).
 
@@ -42,19 +42,21 @@
 
 **D.2.5** As far as points D.2.2 and D.2.3 are concerned, the normal rules are valid for the sighted player.
 
+**D.2.6** Chessclock for visually disabled players:
+
 **D.2.6.1** A specially constructed chessclock for the visually disabled shall be admissible. It should be able to announce the time and number of moves to the visually disabled player.
 
 **D.2.6.2** Alternatively an analogue clock with the following features may be considered:
 
-**D.2.6.2.1** a dial fitted with reinforced hands, with every five minutes marked by one raised dot, and every 15 minutes by two raised dots, and
+**1)** a dial fitted with reinforced hands, with every five minutes marked by one raised dot, and every 15 minutes by two raised dots, and
 
-**D.2.6.2.2** a flag which can be easily felt; care should be taken that the flag is so arranged as to allow the player to feel the minute hand during the last five minutes of the full hour.
+**2)** a flag which can be easily felt; care should be taken that the flag is so arranged as to allow the player to feel the minute hand during the last five minutes of the full hour.
 
 **D.2.7** The visually disabled player must keep score of the game in Braille or longhand, or record the moves on a recording device.
 
 **D.2.8** A slip of the tongue in the announcement of a move must be corrected immediately and before the clock of the opponent is started.
 
-**D.2.9** If during a game different positions should arise on the two boards, they must be corrected with the assistance of the arbiter and by consulting both players' game scores. If the two game scores correspond with each other, the player who has written the correct move but made the wrong one must adjust his position to correspond with the move on the game scores. When the game scores are found to differ, the moves shall be retraced to the point where the two scores agree, and the arbiter shall readjust the clocks accordingly.
+**D.2.9** If during a game different positions should arise on the two boards, they must be corrected with the assistance of the arbiter and by consulting both players' game scores. If the two game scores correspond with each other, the player who has written the correct move but made the wrong one must adjust his/her position to correspond with the move on the game scores. When the game scores are found to differ, the moves shall be retraced to the point where the two scores agree, and the arbiter shall readjust the clocks accordingly.
 
 **D.2.10** The visually disabled player shall have the right to make use of an assistant who shall have any or all of the following duties:
 
@@ -62,12 +64,12 @@
 
 **D.2.10.2** announcing the moves of both players,
 
-**D.2.10.3** keeping the game score of the visually disabled player and starting his opponent's clock
+**D.2.10.3** keeping the game score of the visually disabled player and starting his/her opponent's clock
 
-**D.2.10.4** informing the visually disabled player, only at his request, of the number of moves completed and the time used up by both players,
+**D.2.10.4** informing the visually disabled player, only at his/her request, of the number of moves completed and the time used up by both players,
 
-**D.2.10.5** claiming the game in cases where the time limit has been exceeded and informing the arbiter when the sighted player has touched one of his pieces,
+**D.2.10.5** claiming the game in cases where the time limit has been exceeded and informing the arbiter when the sighted player has touched one of his/her pieces,
 
 **D.2.10.6** carrying out the necessary formalities in cases where the game is adjourned.
 
-**D.2.11** If the visually disabled player does not make use of an assistant, the sighted player may make use of one who shall carry out the duties mentioned in points D.2.10.1 and D.2.10.2. An assistant must be used in the case of a visually disabled player paired with a hearing impaired player.
+**D.2.11** If the visually disabled player does not make use of an assistant, the sighted player may make use of one who shall carry out the duties mentioned in points D.2.10.1 and D.2.10.2. An assistant must be used in the case of a visually disabled player paired with a hearing-impaired player.
